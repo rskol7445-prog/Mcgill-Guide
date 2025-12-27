@@ -1,2 +1,2 @@
 # Mcgill-Guide
-help student navigate find the right environment
+help students find the right environment
